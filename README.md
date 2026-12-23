@@ -1,4 +1,24 @@
-# Wingman — Personal AI Operator
+<div align="center">
+
+<img src="https://github.com/arpitsingh404.png?size=200" width="110" alt="Arpit Singh" />
+
+# 🧠 Wingman
+
+### Local-first personal AI operator with real tools — web, files, shell, SSH, Gmail & RAG
+
+[![Language](https://img.shields.io/github/languages/top/arpitsingh404/wingman?style=for-the-badge&color=6C4EF6)](https://github.com/arpitsingh404/wingman)
+[![Stars](https://img.shields.io/github/stars/arpitsingh404/wingman?style=for-the-badge&color=FF2D87&logo=github)](https://github.com/arpitsingh404/wingman/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/arpitsingh404/wingman?style=for-the-badge&color=22D3EE)](https://github.com/arpitsingh404/wingman/commits)
+[![License](https://img.shields.io/github/license/arpitsingh404/wingman?style=for-the-badge&color=22C55E)](LICENSE)
+
+[![Website](https://img.shields.io/badge/Website-insafelabs.in-6C4EF6?style=flat-square&logo=googlechrome&logoColor=white)](https://insafelabs.in)
+[![Author](https://img.shields.io/badge/Author-Arpit%20Singh-0F172A?style=flat-square&logo=github)](https://github.com/arpitsingh404)
+
+</div>
+
+---
+
+## 📖 Overview
 
 > A local-first, self-hosted AI operator that **actually does things**: web research, files,
 > Python/shell, SSH/VPS, Gmail, a document knowledge base, autonomous multi-agent runs — and
@@ -293,3 +313,20 @@ wingman/
 
 - GitHub: [@arpitsingh404](https://github.com/arpitsingh404)
 - Repository: [wingman](https://github.com/arpitsingh404/wingman)
+
+---
+
+<div align="center">
+
+### Built by [Arpit Singh](https://github.com/arpitsingh404)
+
+Security researcher & local-first AI builder · Building [InSafeLabs](https://insafelabs.in)
+
+[![GitHub](https://img.shields.io/badge/GitHub-arpitsingh404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arpitsingh404)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpit-singh-168a7b2a1)
+[![Email](https://img.shields.io/badge/Email-Proton-FF2D87?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:arpitsingh404@proton.me)
+[![Website](https://img.shields.io/badge/Website-insafelabs.in-6C4EF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://insafelabs.in)
+
+<sub>⭐ Star this repo if you find it useful · Keep the data local.</sub>
+
+</div>
