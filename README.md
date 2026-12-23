@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/arpitsingh404.png?size=200" width="110" alt="Arpit Singh" />
-
 # 🧠 Wingman
 
 ### Local-first personal AI operator with real tools — web, files, shell, SSH, Gmail & RAG
